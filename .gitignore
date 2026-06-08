@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# Spark & Hadoop logs / temporary files
+.sparkstg/
+metastore_db/
+derby.log
+spark-warehouse/
+
+# OS files
+.DS_Store
+Thumbs.db
